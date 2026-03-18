@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Ayurveda Healing - Wellness Articles</title>
+    <meta name="description" content="Discover the latest insights on Ayurvedic living, herbal remedies, and holistic wellness from our experts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <div class="logo-text">
+                    <span class="logo-top">AYURVEDA</span>
+                    <span class="logo-bottom">HEALING</span>
+                </div>
+            </div>
+            
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="blog.html" class="active">BLOG</a></li>
+                    <li><a href="discounts.html">DISCOUNTS</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search here...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="user-actions">
+                    <a href="#" class="user-btn"><i class="fas fa-user"></i></a>
+                    <a href="#" class="cart-btn"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+                </div>
+                <button class="mobile-nav-toggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header blog-header">
+            <div class="container">
+                <h1 class="reveal-text active">WELLNESS INSIGHTS</h1>
+                <p class="reveal-text active">Your guide to living a balanced and harmonious life.</p>
+            </div>
+        </section>
+
+        <section class="blog-section">
+            <div class="container blog-layout">
+                <!-- Blog Main Content -->
+                <div class="blog-main">
+                    <!-- Featured Post -->
+                    <article class="blog-card featured-blog reveal-text active">
+                        <div class="blog-image">
+                            <img src="blog1.png" alt="Herbal Tea">
+                            <div class="blog-date"><span>15</span> Mar</div>
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span><i class="fas fa-user"></i> By Dr. Anjali</span>
+                                <span><i class="fas fa-tag"></i> Herbal Remedies</span>
+                            </div>
+                            <h2>5 Morning Rituals for Natural Energy</h2>
+                            <p>Discover how simple Ayurvedic practices can transform your mornings and provide sustained energy throughout the day without the crash of caffeine.</p>
+                            <a href="#" class="read-more">Read Full Story <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Grid -->
+                    <div class="blog-grid-secondary">
+                        <article class="blog-card reveal-text active">
+                            <div class="blog-image">
+                                <img src="blog2.png" alt="Meditation">
+                                <div class="blog-date"><span>12</span> Mar</div>
+                            </div>
+                            <div class="blog-content">
+                                <div class="blog-meta">
+                                    <span><i class="fas fa-user"></i> By Sarah J.</span>
+                                    <span><i class="fas fa-tag"></i> Mindfulness</span>
+                                </div>
+                                <h3>The Art of Mindful Breathing</h3>
+                                <p>Simple techniques to reduce stress and anxiety in under 10 minutes a day using ancient Pranayama methods.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+
+                        <article class="blog-card reveal-text active">
+                            <div class="blog-image">
+                                <img src="blog3.png" alt="Spices">
+                                <div class="blog-date"><span>08</span> Mar</div>
+                            </div>
+                            <div class="blog-content">
+                                <div class="blog-meta">
+                                    <span><i class="fas fa-user"></i> By Chef Rohan</span>
+                                    <span><i class="fas fa-tag"></i> Sattvic Diet</span>
+                                </div>
+                                <h3>Spices That Heal: A Kitchen Guide</h3>
+                                <p>Transform your meals into medicine with these five essential Ayurvedic spices that every kitchen must have.</p>
+                                <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Blog Sidebar -->
+                <aside class="blog-sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Search Blog</h3>
+                        <div class="search-bar sidebar-search">
+                            <input type="text" placeholder="Type to search...">
+                            <button><i class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <ul class="sidebar-list">
+                            <li><a href="#">Ayurvedic Tips <span>(12)</span></a></li>
+                            <li><a href="#">Healthy Recipes <span>(8)</span></a></li>
+                            <li><a href="#">Mindfulness <span>(15)</span></a></li>
+                            <li><a href="#">Herbal Knowledge <span>(20)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget newsletter-widget">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <h3>Newsletter</h3>
+                        <p>Get wellness in your inbox weekly.</p>
+                        <form class="sidebar-form">
+                            <input type="email" placeholder="Your Email" required>
+                            <button type="submit" class="btn btn-primary btn-block">Subscribe</button>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2024 Ayurveda Healing. All rights reserved. Premium Ayurvedic Solutions.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

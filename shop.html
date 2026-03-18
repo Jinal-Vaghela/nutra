@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Ayurveda Healing - Pure Herbal Solutions</title>
+    <meta name="description" content="Explore our full collection of premium Ayurvedic supplements, powders, and oils. Pure, natural, and effective.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <div class="logo-text">
+                    <span class="logo-top">AYURVEDA</span>
+                    <span class="logo-bottom">HEALING</span>
+                </div>
+            </div>
+            
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="shop.html" class="active">SHOP</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="discounts.html">DISCOUNTS</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search here...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="user-actions">
+                    <a href="#" class="user-btn"><i class="fas fa-user"></i></a>
+                    <a href="#" class="cart-btn"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+                </div>
+                <button class="mobile-nav-toggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="reveal-text active">OUR COLLECTIONS</h1>
+                <p class="reveal-text active">Purely sourced, traditionally prepared, and modernly delivered.</p>
+            </div>
+        </section>
+
+        <section class="shop-grid-section">
+            <div class="container shop-layout">
+                <!-- Filters Sidebar -->
+                <aside class="filters">
+                    <div class="filter-group">
+                        <h3>Categories</h3>
+                        <ul>
+                            <li><label><input type="checkbox" checked> All Products</label></li>
+                            <li><label><input type="checkbox"> Capsules & Tablets</label></li>
+                            <li><label><input type="checkbox"> Herbal Powders</label></li>
+                            <li><label><input type="checkbox"> Essential Oils</label></li>
+                            <li><label><input type="checkbox"> Health Juices</label></li>
+                        </ul>
+                    </div>
+                    <div class="filter-group">
+                        <h3>Price Range</h3>
+                        <input type="range" min="10" max="200" value="100" class="price-slider">
+                        <div class="price-labels">
+                            <span>$10</span>
+                            <span>$200</span>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <h3>Health Goals</h3>
+                        <ul>
+                            <li><label><input type="checkbox"> Immunity</label></li>
+                            <li><label><input type="checkbox"> Stress Relief</label></li>
+                            <li><label><input type="checkbox"> Digestion</label></li>
+                            <li><label><input type="checkbox"> Skin & Hair</label></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Products Grid -->
+                <div class="shop-display">
+                    <div class="sort-bar">
+                        <span>Showing 9 products</span>
+                        <select>
+                            <option>Sort by: Popularity</option>
+                            <option>Sort by: Newest</option>
+                            <option>Sort by: Price Low to High</option>
+                            <option>Sort by: Price High to Low</option>
+                        </select>
+                    </div>
+
+                    <div class="product-grid shop-page-grid">
+                        <!-- Product 1: Ashwagandha -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <div class="image-bg-circle"></div>
+                                <img src="ashwagandha.png" alt="Ashwagandha Capsules">
+                                <div class="badge">Bestseller</div>
+                                <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                            <div class="product-info">
+                                <h3>Ashwagandha Capsules</h3>
+                                <div class="price">
+                                    <span class="current-price">$34.99</span>
+                                </div>
+                                <p class="delivery"><i class="fas fa-star"></i> 4.9 (120 reviews)</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 2: Triphala -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <div class="image-bg-circle"></div>
+                                <img src="triphala.png" alt="Triphala Powder">
+                                <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                            <div class="product-info">
+                                <h3>Triphala Powder</h3>
+                                <div class="price">
+                                    <span class="current-price">$19.99</span>
+                                    <span class="old-price">$24.99</span>
+                                </div>
+                                <p class="delivery"><i class="fas fa-star"></i> 4.8 (85 reviews)</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 3: Brahmi -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <div class="image-bg-circle"></div>
+                                <img src="brahmi.png" alt="Brahmi Extract">
+                                <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                            <div class="product-info">
+                                <h3>Brahmi Brain Booster</h3>
+                                <div class="price">
+                                    <span class="current-price">$27.50</span>
+                                </div>
+                                <p class="delivery"><i class="fas fa-star"></i> 4.7 (56 reviews)</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 4: Neem -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <div class="image-bg-circle"></div>
+                                <img src="neem.png" alt="Neem Oil">
+                                <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                            <div class="product-info">
+                                <h3>Pure Neem Oil</h3>
+                                <div class="price">
+                                    <span class="current-price">$15.99</span>
+                                </div>
+                                <p class="delivery"><i class="fas fa-star"></i> 4.6 (42 reviews)</p>
+                            </div>
+                        </div>
+
+                        <!-- Re-using previous products for density -->
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <div class="image-bg-circle"></div>
+                                <img src="gokshura.png" alt="Gokshura">
+                                <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                            <div class="product-info">
+                                <h3>Gokshura Capsules</h3>
+                                <div class="price">
+                                    <span class="current-price">$29.99</span>
+                                </div>
+                                <p class="delivery"><i class="fas fa-star"></i> 4.8 (93 reviews)</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-image-container">
+                                <div class="image-bg-circle"></div>
+                                <img src="shilajit.png" alt="Shilajit">
+                                <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                            </div>
+                            <div class="product-info">
+                                <h3>Shilajit Resin</h3>
+                                <div class="price">
+                                    <span class="current-price">$45.00</span>
+                                </div>
+                                <p class="delivery"><i class="fas fa-star"></i> 4.9 (210 reviews)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pagination">
+                        <a href="#" class="active">1</a>
+                        <a href="#">2</a>
+                        <a href="#">3</a>
+                        <a href="#"><i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2024 Ayurveda Healing. All rights reserved. Premium Ayurvedic Solutions.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

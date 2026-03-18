@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayurveda Healing | Natural Wellness Solutions</title>
+    <meta name="description" content="Unlock the secrets of Ayurveda for a balanced and healthy life with pure herbal remedies and time-tested traditions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <div class="logo-text">
+                    <span class="logo-top">AYURVEDA</span>
+                    <span class="logo-bottom">HEALING</span>
+                </div>
+            </div>
+            
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">HOME</a></li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="discounts.html">DISCOUNTS</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search here...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="user-actions">
+                    <a href="#" class="user-btn"><i class="fas fa-user"></i></a>
+                    <a href="#" class="cart-btn"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+                </div>
+                <button class="mobile-nav-toggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1 class="reveal-text">EMBRACE <br>AYURVEDA'S NATURAL <br>HEALING.</h1>
+                    <p class="reveal-text">Unlock the secrets of Ayurveda for a balanced and healthy life. Embrace nature's healing with pure herbal remedies, rejuvenating therapies, and time-tested traditions.</p>
+                    <a href="#" class="btn btn-primary reveal-text">
+                        <i class="fas fa-location-arrow"></i> Explore more
+                    </a>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-container">
+                        <div class="circular-accent"></div>
+                        <img src="hero.png" alt="Ayurvedic mortar and pestle" class="hero-img">
+                        <div class="floating-leaf leaf-1"><i class="fas fa-leaf"></i></div>
+                        <div class="floating-leaf leaf-2"><i class="fas fa-leaf"></i></div>
+                        <div class="floating-leaf leaf-3"><i class="fas fa-leaf"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="todays-deal">
+            <div class="container">
+                <div class="deal-header">
+                    <div class="deal-title">
+                        <h2>TODAY'S DEAL</h2>
+                        <p>Shop authentic Ayurvedic products for holistic wellness today!</p>
+                    </div>
+                    <div class="countdown" id="countdown">
+                        <div class="time-block">
+                            <span class="time-num" id="days">10</span>
+                            <span class="time-label">Days</span>
+                        </div>
+                        <div class="time-separator">:</div>
+                        <div class="time-block">
+                            <span class="time-num" id="hours">08</span>
+                            <span class="time-label">Hrs</span>
+                        </div>
+                        <div class="time-separator">:</div>
+                        <div class="time-block">
+                            <span class="time-num" id="mins">32</span>
+                            <span class="time-label">Mins</span>
+                        </div>
+                        <div class="time-separator">:</div>
+                        <div class="time-block">
+                            <span class="time-num" id="secs">13</span>
+                            <span class="time-label">Secs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <div class="image-bg-circle"></div>
+                            <img src="gokshura.png" alt="Gokshura Capsules">
+                            <div class="badge">Herbal</div>
+                            <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <h3>Gokshura Capsules</h3>
+                            <div class="price">
+                                <span class="current-price">$29.99</span>
+                                <span class="old-price">$39.99</span>
+                            </div>
+                            <p class="delivery"><i class="fas fa-truck"></i> Delivery by Tomorrow</p>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <div class="image-bg-circle"></div>
+                            <img src="arjuna.png" alt="Arjuna Powder">
+                            <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <h3>Arjuna Powder</h3>
+                            <div class="price">
+                                <span class="current-price">$29.99</span>
+                                <span class="old-price">$39.99</span>
+                            </div>
+                            <p class="delivery"><i class="fas fa-truck"></i> Delivery by Tomorrow</p>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <div class="image-bg-circle"></div>
+                            <img src="dashmool.png" alt="Dashmool Powder">
+                            <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <h3>Dashmool Powder</h3>
+                            <div class="price">
+                                <span class="current-price">$29.99</span>
+                                <span class="old-price">$39.99</span>
+                            </div>
+                            <p class="delivery"><i class="fas fa-truck"></i> Delivery by Tomorrow</p>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <div class="image-bg-circle"></div>
+                            <img src="shilajit.png" alt="Shilajit Resin">
+                            <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <h3>Shilajit Resin</h3>
+                            <div class="price">
+                                <span class="current-price">$29.99</span>
+                                <span class="old-price">$39.99</span>
+                            </div>
+                            <p class="delivery"><i class="fas fa-truck"></i> Delivery by Tomorrow</p>
+                        </div>
+                    </div>
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <div class="image-bg-circle"></div>
+                            <img src="jatamansi.png" alt="Jatamansi Oil">
+                            <button class="quick-add"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                        <div class="product-info">
+                            <h3>Jatamansi Oil</h3>
+                            <div class="price">
+                                <span class="current-price">$29.99</span>
+                                <span class="old-price">$39.99</span>
+                            </div>
+                            <p class="delivery"><i class="fas fa-truck"></i> Delivery by Tomorrow</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2024 Ayurveda Healing. All rights reserved. Premium Ayurvedic Solutions.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
